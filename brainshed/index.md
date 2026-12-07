@@ -75,7 +75,7 @@ You may also complain to your privacy regulator, for example:
 
 ## Children
 
-Brainshed is not directed at children under 16, and we do not knowingly collect their personal information. If you believe a child has given us information, contact us and we will delete it.
+Brainshed is not intended for children under 13, and we don't knowingly collect personal information from them. If you're under the age where your country requires a parent's permission to use online services, please get their permission first. If you believe a child under 13 has created an account, contact us and we'll delete it.
 
 ## Changes to this policy
 
