@@ -1,8 +1,8 @@
 # Brainshed Privacy Policy
 
-**Effective date:** [DATE YOU PUBLISH]
+**Effective date:** 7th December 2026
 
-Brainshed is a notes and nudges app developed by [YOUR NAME OR BUSINESS NAME], based in Australia ("we", "us"). This policy explains what information the app handles, why, and the choices you have.
+Brainshed is a notes and nudges app developed by Glenn Purcell, based in Australia ("we", "us"). This policy explains what information the app handles, why, and the choices you have.
 
 **Contact:** glennp3001@googlemail.com
 
@@ -54,7 +54,7 @@ When you delete your account, we delete your account, notes, nudges and preferen
 
 ## Deleting your account
 
-- **In the app:** Preferences > Account > Delete account
+- **In the app:** Preferences > Delete account
 - **Without the app:** email glennp3001@googlemail.com from your account's email address with the subject "Delete my Brainshed account". We may need to verify that the account is yours.
 
 Deleting your account does not refund a purchase.
